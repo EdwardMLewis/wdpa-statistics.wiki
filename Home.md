@@ -37,6 +37,8 @@ This tool has (n) inputs:
 
 ***
 ### How XXXX works
+**Please Note that this description covers how the model works at a high level. To know which specific tools are used, and the specific parameters of those tools then please review the script itself.
+
 Fundamentally, the tool can be divided into 7 major steps:
 1. Preparing the WDPA for analysis;
 2. Geoprocessing the entire WDPA;
@@ -57,12 +59,46 @@ The repaired feature classes (fc) are then filtered to remove the sites listed a
 The filtered points are then geodesically buffered in accordance to their REP_AREA values.
 The buffered points are then merged to the filtered polygons to create one definitive protected area fc 'PolyBuffpnt'.
 
+#### Step 2: Geoprocessing the entire WDPA
+This is one of the biggest steps.
+
+The PolyBuffpnt undergoes a Union with itself, splitting up the WDPA into all overlapping component parts.
+(Insert image?)
+The XY centroid of each polygon is calculated.
+Those polygons with overlapping XY centroids are removed, dissolved flat to remove their overlaps and then put back.
+The now flat WDPA layer is now intersected with the baselayer
+The intersected flat WDPA layer is projected into the equal area projection Mollweide
+The projected layer has the area of each polygon calculated
+
+#### Step 3: Geoprocessing the entire WDPA by country
+**Q: Why do we geoprocess again by country?**
+**A: When we geoprocess the entire WDPA (step 1) we disregard what country submitted what site. When we report country stats we do not define a country's network based on geographic delineations (i.e. country boundaries), instead we report based on all sites that have that country's ISO3166 code. The major reason for this is PA boundaries can often be of variable accuracy and rarely align to country boundaries (which can also be disputed), thus you can easily artificially insert false negatives/positives into country reporting this way (it's also prone to political disagreement).
+
+This branch of the model starts with the PolyBuffpnt and has a very similar set of tools as Step 2.
+
+Sites with a single ISO3 code (i.e. 'BRA') are selected from PolyBuffpnt into a separate fc
+Site with multiple ISO3 codes (i.e. 'BRA;ECU') are selected from PolyBuffpnt into a separate fc
+
+#### Step 4:
+#### Step 5:
+#### Step 6:
+#### Step 7:
+#### Step 8:
+#### Step 2:
+
 ***
 ### Installing and using XXXX in ArcGIS Pro
 
 ***
 ### Troubleshooting common errors
+**Q: Why do UNEP-WCMC country stats differ from official nationally reported stats?**
+**A:
 
+**Q: Why don't we use geographic delineation for ABNJ coverage?**
+**A:
+
+**Q: Why do we remove Antarctica from the terrestrial global coverage statistics?**
+**A:
 ***
 ### Exploring the outputs
 
