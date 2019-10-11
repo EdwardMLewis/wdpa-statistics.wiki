@@ -18,5 +18,19 @@ Supervisor: Yichuan Shi
 
 ***
 
-#### Installation requirements
+### Installation requirements
 
+***
+
+### How XXXX works
+
+***
+### Installing and using XXXX in ArcGIS Pro
+
+***
+### Troubleshooting common errors
+
+***
+### Exploring the outputs
+
+***
