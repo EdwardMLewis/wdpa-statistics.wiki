@@ -76,15 +76,45 @@ The projected layer has the area of each polygon calculated
 
 This branch of the model starts with the PolyBuffpnt and has a very similar set of tools as Step 2.
 
-Sites with a single ISO3 code (i.e. 'BRA') are selected from PolyBuffpnt into a separate fc
-Site with multiple ISO3 codes (i.e. 'BRA;ECU') are selected from PolyBuffpnt into a separate fc
+Sites with a single ISO3 code (i.e. 'BRA') are selected from PolyBuffpnt into a separate fc 'non-transboundary'
+Site with multiple ISO3 codes (i.e. 'BRA;ECU') are selected from PolyBuffpnt into a separate fc 'transboundary'
+Transboundary sites are erased from the non-transboundary sites, leaving geographies originating solely from transboundary sites.
+Both the non-transboundary and the erased-transboundary sites are intersected with the baselayer
+Both the non-transboundary and the erased-transboundary sites are projected into Mollweide.
+Both the non-transboundary and the erased-transboundary sites have their areas calculated.
 
-#### Step 4:
-#### Step 5:
-#### Step 6:
-#### Step 7:
+#### Step 4: Geoprocessing sites in the WDPA with a PAME assessment;
+**Q: Why do we geoprocess again for PAME sites?**
+**A: Despite Step 4 consisting of an identical workflow to Step 3 it must be replicated with just those sites that have had a PAME assessment because...
+
+This step also starts at the PolyBuffpnt.
+
+The Polybuffpnt is joined to a list of sites that have had PAME assessments
+PAME Sites with a single ISO3 code (i.e. 'BRA') are selected from PolyBuffpnt into a separate fc 'PAME non-transboundary'
+PAME Site with multiple ISO3 codes (i.e. 'BRA;ECU') are selected from PolyBuffpnt into a separate fc 'PAME transboundary'
+PAME Transboundary sites are erased from the PAME non-transboundary sites, leaving geographies originating solely from PAME transboundary sites.
+Both the PAME non-transboundary and the PAME erased-transboundary sites are intersected with the baselayer
+Both the PAME non-transboundary and the PAME erased-transboundary sites are projected into Mollweide.
+Both the PAME non-transboundary and the PAME erased-transboundary sites have their areas calculated. 
+
+#### Step 5: Creating summary statistics on the entire WDPA
+This step starts from the end of Step 2.
+Global reporting is quite simple, we just need to know the total global flat area of protected areas, split by land, EEZ and ABNJ.
+
+A Summary Statistics is run by PA_AREA (sum) by type.
+This output file has to be further formatted however.
+
+**Q: Why does it have to be further formatted?
+**A: ...
+
+#### Step 6: Creating summary statistics on the entire WDPA on a country by country basis
+This Step starts from the end of Step 3.
+
+#### Step 7: Creating summary statistics on sites in the WDPA with a PAME assessment.
+This Step starts from the end of Step 4.
+
 #### Step 8:
-#### Step 2:
+
 
 ***
 ### Installing and using XXXX in ArcGIS Pro
