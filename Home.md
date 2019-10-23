@@ -1,6 +1,6 @@
-# XXXX ( insert Name): an set of analytical tools for the World Database of Protected Areas
+# PACT: a repository aimed at curating Protected Area Coverage Tools.
 
-This document is to guide you through the usage of XXXX, a set of analytical tools developed to create geospatial products and statistics on the [World Database of Protected Areas](https://www.protectedplanet.net/).
+This document is to guide you through the usage of PACT, an analytical tool developed to create geospatial products and statistics on the [World Database of Protected Areas](https://www.protectedplanet.net/).
 
 ***
 
@@ -36,7 +36,7 @@ This tool has (n) inputs:
 10. ...
 
 ***
-### How XXXX works
+### How PACT works
 **Please Note that this description covers how the model works at a high level. To know which specific tools are used, and the specific parameters of those tools then please review the script itself.
 
 Fundamentally, the tool can be divided into 7 major steps:
@@ -117,7 +117,7 @@ This Step starts from the end of Step 4.
 
 
 ***
-### Installing and using XXXX in ArcGIS Pro
+### Installing and using PACT in ArcGIS Pro
 
 ***
 ### Troubleshooting common errors
