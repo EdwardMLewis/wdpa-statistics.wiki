@@ -4,7 +4,7 @@ This document is to guide you through the usage of XXXX, a set of analytical too
 
 ***
 
-Author: Ed Lewis
+Author: Ed Lewis  
 Supervisor: Yichuan Shi
 
 ***
