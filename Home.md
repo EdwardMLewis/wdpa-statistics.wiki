@@ -120,15 +120,15 @@ This Step starts from the end of Step 4.
 ### Installing and using PACT in ArcGIS Pro
 
 ***
-### Troubleshooting common errors
-**Q: Why do UNEP-WCMC country stats differ from official nationally reported stats?**
+### FAQs/Troubleshooting
+**Q: Why do UNEP-WCMC country stats differ from official nationally reported stats?**  
 **A: There are many many reasons why there may (or more likely will) be differences between the statistics PACT creates and those produced by the country. From experience of dealing with multiple country queries on this matter, in a rough descending order of importance: which sites are included (we remove MAB/proposed/not reported whilst they will often not have regional/international), whether they include OECMs, how they define marine sites, what basemap they use, what projection they use, how they deal with points etc etc.
 
-**Q: Why don't we use geographic delineation for ABNJ coverage?**
+**Q: Why don't we use geographic delineation for ABNJ coverage?**  
 **A: ABNJ coverage is calculated through the WDPA ISO3 field because whilst many nationally designated marine protected areas may overlap (to various degrees) with the geographic ABNJ area they are in fact still managed by a country and are subject to that country's legislation. If we were to use the geographic ABNJ then the coverage of international waters would be higher, but marine areas within national jurisdiction would be lower.
 
-**Q: Why do we remove Antarctica (ATA) from the terrestrial global coverage statistics?**
-**A: UNEP-WCMC has been removing ATA land from global coverage statistics since the [first protected planet report](https://cmsdata.iucn.org/downloads/protected_planet_report.pdf). Though the rationale is inconclusive, it would seemingly be due to the fact that ATA land is already largely considered some form of ('reserve')[https://en.wikipedia.org/wiki/Antarctic_Treaty_System]. If ATA land were to be added then terrestrial coverage would drop quite significantly.
+**Q: Why do we remove Antarctica (ATA) from the terrestrial global coverage statistics?**  
+**A: UNEP-WCMC has been removing ATA land from global coverage statistics since the [first protected planet report](https://cmsdata.iucn.org/downloads/protected_planet_report.pdf). Though the rationale is inconclusive, it would seemingly be due to the fact that ATA land is already largely considered some form of (reserve) [https://en.wikipedia.org/wiki/Antarctic_Treaty_System]. If ATA land were to be added then terrestrial coverage would drop quite significantly.
 ***
 ### Exploring the outputs
 There are few tangible outputs from PACT for two major reasons:
