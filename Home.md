@@ -84,7 +84,7 @@ Both the non-transboundary and the erased-transboundary sites are projected into
 Both the non-transboundary and the erased-transboundary sites have their areas calculated.
 
 #### Step 4: Geoprocessing sites in the WDPA with a PAME assessment;
-**Q: Why do we geoprocess again for PAME sites?**
+**Q: Why do we geoprocess again for PAME sites?**  
 **A: Despite Step 4 consisting of an identical workflow to Step 3 it must be replicated with just those sites that have had a PAME assessment because...
 
 This step also starts at the PolyBuffpnt.
@@ -99,19 +99,27 @@ Both the PAME non-transboundary and the PAME erased-transboundary sites have the
 
 #### Step 5: Creating summary statistics on the entire WDPA
 This step starts from the end of Step 2.
-Global reporting is quite simple, we just need to know the total global flat area of protected areas, split by land, EEZ and ABNJ.
+Global reporting is quite simple, we just need to know the total global flat area of protected areas (km2), split by land, EEZ and ABNJ.
 
-A Summary Statistics is run by PA_AREA (sum) by type.
-This output file has to be further formatted however.
+Global summary statistics are run by summing the PA area field () by realm (type field).
+This output file has to be further formatted however in the global summary pa coverage template - which has ~7 further formatting steps.
 
-**Q: Why does it have to be further formatted?
-**A: ...
+**Q: Why do the global coverage numbers have to be further formatted?  
+**A: Formatting the data in Excel enables the user to eyeball the data, compare it to the previous months' data, and ensure it is in the correct format for Informatics.
 
 #### Step 6: Creating summary statistics on the entire WDPA on a country by country basis
 This Step starts from the end of Step 3.
 
+National summary statistics are run by summing the PA area field () by ISO3 and realm (type field).
+This output file has to be further formatted however int eh national summary pa coverage template - which has ~n further formatting steps.
+
+**Q: Why do the national coverage stats have to be further formatted?  
+**A: Formatting the data in Excel enables the user to eyeball the data, compare it to the previous months' data, and ensure it is in the correct format for Informatics. 
+
 #### Step 7: Creating summary statistics on sites in the WDPA with a PAME assessment.
 This Step starts from the end of Step 4.
+
+The summary statistics on sites with a PAME assessment is actually embedded within Step 6 and the output there.
 
 #### Step 8:
 
