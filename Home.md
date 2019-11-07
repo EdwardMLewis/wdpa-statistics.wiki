@@ -19,18 +19,18 @@ The WDPA team have been running analyses on the WDPA for years. Until 2014 this 
 ***
 
 ### Installation requirements
-This script does not need to be run in ArcGIS software but will be run in ArcGIS Pro by UNEP-WCMC staff.
+This script is written to be run in ArcGIS or, ideally, ArcGIS Pro. Due to the size of the input datasets it is recommended that your computer has at least 16gb RAM and >50gb space on the C drive.
 ***
 
 ### A description of the tool's inputs
-This tool has (n) inputs:
-1. WDPA Public point
-2. WDPA Restricted point (CHN)
-3. WDPA Public polygon
-4. WDPA Restricted polygon (CHN)
-5. WDPA Restricted polygon (CDDA)
-6. WDPA Restricted polygon (SHN)
-7. PAME sites
+This tool has 11 inputs that need to be prepared and defined prior to running the script:
+1. WDPA Public point _([available here]((https://protectedplanet.net/))_;
+2. WDPA Restricted point (CHN) _(not available to non-UNEP-WCMC staff)_;
+3. WDPA Public polygon _([available here]((https://protectedplanet.net/))_;
+4. WDPA Restricted polygon (CHN) _(not available to non-UNEP-WCMC staff)_;
+5. WDPA Restricted polygon (CDDA) _(not available to non-UNEP-WCMC staff)_;
+6. WDPA Restricted polygon (SHN) _(not available to non-UNEP-WCMC staff)_;
+7. PAME sites _([[available here](https://pame.protectedplanet.net/)]((not available to non-UNEP-WCMC staff);))_;
 8. Baselayer (WVS-EEZ....)
 9. Baselayer tabular (WVS-EEZ...dbf format)
 10. ...
