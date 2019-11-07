@@ -126,9 +126,6 @@ The summary statistics on sites with a PAME assessment is actually embedded with
 
 
 ***
-### Installing and using PACT in ArcGIS Pro
-
-***
 ### FAQs/Troubleshooting
 **Q: Why do UNEP-WCMC country stats differ from official nationally reported stats?**  
 **A: There are many many reasons why there may (or more likely will) be differences between the statistics PACT creates and those produced by the country. From experience of dealing with multiple country queries on this matter, in a rough descending order of importance: which sites are included (we remove MAB/proposed/not reported whilst they will often not have regional/international), whether they include OECMs, how they define marine sites, what basemap they use, what projection they use, how they deal with points etc etc.
@@ -140,17 +137,18 @@ The summary statistics on sites with a PAME assessment is actually embedded with
 **A: UNEP-WCMC has been removing ATA land from global coverage statistics since the [first protected planet report](https://cmsdata.iucn.org/downloads/protected_planet_report.pdf). Though the rationale is inconclusive, it would seemingly be due to the fact that ATA land is already largely considered some form of (reserve) [https://en.wikipedia.org/wiki/Antarctic_Treaty_System]. If ATA land were to be added then terrestrial coverage would drop quite significantly.
 ***
 ### Exploring the outputs
-There are few tangible outputs from PACT for two major reasons:
+There are only a few tangible outputs from PACT for two major reasons:
 1) a lot of the outputs are stored in_memory\ and are thus removed once the script has successfully completed.
 2) If not for in_memory\ the tool will create a sizeable amount (>10gb) of spatial data each time it is run, which can quickly use up space.
 
-There is one major spatial output:
-"PolyBuffpnt": The singular spatial representation of all protected areas for that month (excluding sites for QC reasons).
+There are several spatial outputs that are kept as they are useful for any additional analyses.  
+1. "all_wdpa_polybuffpnt": The singular spatial representation of all protected areas for that month (excluding sites for QC reasons). This is the best fc to use for doing analyses like 'counts' of particular designations etc.  
+2. "all_wdpa_polybuffpnt_union_flat_intersect": The global flat version of 'all_wdpa_polybuffpnt' which has been intersected with a basemap. This is the best fc to use for doing geospatial analyses on area where you don't care about attribute data.
 
-There are two major tabular outputs:
-"global_coverage_statistics": A summary table of global PA coverage by realm
-"national_coverage_statistics": A summary table of national PA and PAME coverage by country.
-
-One can change the 
+There are two major tabular outputs:  
+1. "global_coverage_statistics": A summary table of global PA coverage (km2) per land, EEZ and ABNJ.
+2. "national_coverage_statistics": A summary table of national PA and PAME coverage (km2) by country and terrestrial/marine.
 
 ***
+
+Please note that this is a workflow that is run often and is subject to change at any point. For further information please contact protectedareas@unep-wcmc.org.
