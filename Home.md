@@ -23,17 +23,17 @@ This script is written to be run in ArcGIS or, ideally, ArcGIS Pro. Due to the s
 ***
 
 ### A description of the tool's inputs
-This tool has 11 inputs that need to be prepared and defined prior to running the script:
-1. WDPA Public point _([available here]((https://protectedplanet.net/))_;
+This tool has 10 inputs that need to be prepared and defined prior to running the script:
+1. WDPA Public point _[available here](https://protectedplanet.net/)_;
 2. WDPA Restricted point (CHN) _(not available to non-UNEP-WCMC staff)_;
-3. WDPA Public polygon _([available here]((https://protectedplanet.net/))_;
+3. WDPA Public polygon _[available here](https://protectedplanet.net/)_;
 4. WDPA Restricted polygon (CHN) _(not available to non-UNEP-WCMC staff)_;
 5. WDPA Restricted polygon (CDDA) _(not available to non-UNEP-WCMC staff)_;
 6. WDPA Restricted polygon (SHN) _(not available to non-UNEP-WCMC staff)_;
 7. PAME sites _[available here](https://pame.protectedplanet.net/)_
-8. Baselayer (WVS-EEZ....)
-9. Baselayer tabular (WVS-EEZ...dbf format)
-10. ...
+8. Baselayer _[available here](http://datadryad.org/resource/doi:10.5061/dryad.6gb90.2)_;
+9. Baselayer tabular _[available here](http://datadryad.org/resource/doi:10.5061/dryad.6gb90.2)_;
+10. A Projection file (.prj) for outputs being projected into Mollweide.
 
 ***
 ### How PACT works
