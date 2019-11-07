@@ -39,16 +39,17 @@ This tool has 10 inputs that need to be prepared and defined prior to running th
 ### How PACT works
 **Please Note that this description covers how the model works at a high level. To know which specific tools are used, and the specific parameters of those tools then please review the script itself.
 
-Fundamentally, the tool can be divided into 7 major steps:
-1. Preparing the WDPA for analysis;
-2. Geoprocessing the entire WDPA;
-3. Geoprocessing the entire WDPA on a country by country basis;
-4. Geoprocessing sites in the WDPA with a PAME assessment;
-5. Creating summary statistics on the entire WDPA;
-6. Creating summary statistics on the entire WDPA on a country by country basis;
-7. Creating summary statistics on sites in the WDPA with a PAME assessment.
+Fundamentally, the tool can be divided into 7 major steps:  
+Step 1: Preparing the WDPA for analysis;  
+Step 2: Geoprocessing the entire WDPA;  
+Step 3: Geoprocessing the entire WDPA on a country by country basis;  
+Step 4: Geoprocessing sites in the WDPA with a PAME assessment;  
+Step 5: Creating summary statistics on the entire WDPA;  
+Step 6: Creating summary statistics on the entire WDPA on a country by country basis;  
+Step 7: Creating summary statistics on sites in the WDPA with a PAME assessment.  
 
-There is currently duplication amongst these tasks, but as described below, there is a reason for this.
+There is currently some duplication amongst these steps, but as described below, there is a reason for this.  
+We are continually trying to streamline the workflow in this methodology.
 
 #### Step 1: Prepare the WDPA
 In all WDPA analyses we remove certain sites. These are sites with a STATUS of 'Proposed' or 'Not Reported', sites with  DESIG_ENG of 'UNESCO Man and Biosphere Reserve' and points without a REP_AREA value above 0. For STATUS sites, the reason is evidently that they are do not certainly protect the areas they cover. UNESCO MAB sites are removed as they have a three-tiered nesting structure, only the innermost of which is considered 'protected'. The sites in the WDPA do not yet specify which tier they are. Points with no REP_AREA are automatically removed in the buffering process.
