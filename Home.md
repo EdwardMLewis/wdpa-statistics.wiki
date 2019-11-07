@@ -30,7 +30,7 @@ This tool has 11 inputs that need to be prepared and defined prior to running th
 4. WDPA Restricted polygon (CHN) _(not available to non-UNEP-WCMC staff)_;
 5. WDPA Restricted polygon (CDDA) _(not available to non-UNEP-WCMC staff)_;
 6. WDPA Restricted polygon (SHN) _(not available to non-UNEP-WCMC staff)_;
-7. PAME sites _([[available here](https://pame.protectedplanet.net/)]((not available to non-UNEP-WCMC staff);))_;
+7. PAME sites _[available here](https://pame.protectedplanet.net/_
 8. Baselayer (WVS-EEZ....)
 9. Baselayer tabular (WVS-EEZ...dbf format)
 10. ...
