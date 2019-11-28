@@ -15,11 +15,11 @@ Supervisor: Yichuan Shi
 ***
 
 ### Background
-The WDPA team have been running analyses on the WDPA for years. Until 2014 this were infrequent, entirely manual and extremely resource intensive. Between 2014 and 2019 the analyses were automated using Esri Modelbuilder, evolving to be run in ArcGIS Pro and at a monthly interval. From 2019 it was decided to transition away from Modelbuilder into a purely python environment. There were three major reasons for this: 1) the workflow needed to be automated to a degree beyond Modelbuilder's capabilties, 2) the model was so big that it was becoming sluggish to edit in Pro and 3) the workflow and model itself needed be more publicly available, documented and editable online. It is hoped that from early 2020 all monthly analytical components of the WDPA are run via python scripts, stored in this public,  centralised and regularly updated repo. 
+The WDPA team have been running analyses on the WDPA for years. Until 2014 these were infrequent, entirely manual and extremely resource intensive. Between 2014 and 2016 the analyses were automated using Esri Modelbuilder, evolving to be run in ArcGIS Pro and at a monthly interval. From 2019 it was decided to transition away from Modelbuilder into a purely python environment. There were three major reasons for this: 1) the workflow needed to be automated to a degree beyond Modelbuilder's capabilties, 2) the model was so big that it was becoming sluggish to edit, even in ArcPro and 3) the workflow and model itself needed be more publicly available, documented and editable online. It is hoped that from early 2020 all monthly analytical components of the WDPA are run via python scripts, stored in this public,  centralised and regularly updated repo. 
 ***
 
 ### Installation requirements
-This script is written to be run in ArcGIS or, ideally, ArcGIS Pro. Due to the size of the input datasets it is recommended that your computer has at least 16gb RAM and >50gb space on the C drive.
+This script is written to be run in ArcGIS Pro. Due to the size of the input data it is recommended that your computer has at least 20gb RAM and >50gb space on the C drive.
 ***
 
 ### A description of the tool's inputs
